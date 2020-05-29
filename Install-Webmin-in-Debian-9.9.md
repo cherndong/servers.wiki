@@ -25,5 +25,7 @@ Steps:
 
 6. Use the linux account you used for Webmin installation to login to Webmin admin page.
 
+7. If you have installed firewall in your server before, make sure to allow inbound traffic via port 10000.
+
 Reference:
 * http://www.webmin.com/deb.html
