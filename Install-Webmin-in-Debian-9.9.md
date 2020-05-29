@@ -2,8 +2,8 @@ Webmin is unix based WHM (Web Hosting Management) tool. To help in your understa
 
 We are going to run thru Webmin installation in this topic.
 
-My server spec:
-* T5 small processor, shared hosting
+My server specification:
+* T5 small processor, shared hosting provided by Alibaba cloud.
 * 1 core CPU
 * 1GB RAM
 * Debian 9.9 linux operating system
