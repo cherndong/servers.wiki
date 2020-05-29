@@ -7,10 +7,10 @@ Difference between <apt-get update> and <apt-get upgrade>:
 Steps for apt-get update and installation:
 
 1. Update apt-get package in Debian server using the following command:
-> sudo apt-get update
+   > sudo apt-get update
 
 2. Upgrade apt-get package in Debian server using the following command:
-> sudo apt-get upgrade -y
+   > sudo apt-get upgrade -y
 
 3. Choose “instal the package maintainer’s version” if there is any upgrade message prompted.
 
